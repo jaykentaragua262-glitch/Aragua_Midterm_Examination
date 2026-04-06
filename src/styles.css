@@ -1,1 +1,33 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: yellow;
+}
+
+p {
+    color: red;
+    font-size: 23px;
+}
+
+button {
+    padding: 10px;
+    background-color: green;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    padding: 10px;
+    background-color: white;
+    color: rgb(0, 9, 128);
+    border: none;
+    outline: 1px solid rgb(10, 199, 10);
+}
